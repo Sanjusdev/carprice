@@ -1,14 +1,4 @@
-"""
-setup_model.py
-==============
-Run this script ONCE to train the model and save the .pkl files
-that the Streamlit app needs.
 
-Usage:
-    python setup_model.py
-
-This is a condensed version of the full Jupyter notebook pipeline.
-"""
 
 import pandas as pd
 import numpy as np
@@ -112,7 +102,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 
 # ── 5. Train Random Forest ────────────────────────────────────
-print("\n⏳ Training Random Forest model...")
+print("\n Training Random Forest model...")
 model = RandomForestRegressor(
     n_estimators=200,
     max_depth=10,
@@ -126,7 +116,7 @@ y_pred = model.predict(X_test)
 r2  = r2_score(y_test, y_pred)
 mae = mean_absolute_error(y_test, y_pred)
 
-print(f"✅ Model trained!")
+print(f" Model trained!")
 print(f"   R² Score : {r2*100:.2f}%")
 print(f"   MAE      : ₹{mae:.4f} Lakhs")
 
@@ -143,7 +133,7 @@ with open('label_encoders.pkl', 'wb') as f:
 with open('feature_columns.pkl', 'wb') as f:
     pickle.dump(list(X.columns), f)
 
-print("\n✅ Saved: car_price_model.pkl")
-print("✅ Saved: label_encoders.pkl")
-print("✅ Saved: feature_columns.pkl")
-print("\n🎉 Setup complete! Now run:  streamlit run app.py")
+print("\n Saved: car_price_model.pkl")
+print("\n Saved: label_encoders.pkl")
+print("\n Saved: feature_columns.pkl")
+print("\n Setup complete! Now run:  streamlit run app.py")

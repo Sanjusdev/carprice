@@ -9,7 +9,7 @@
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project builds a **machine learning model** that estimates the market selling price of a used car based on features like:
 
@@ -24,23 +24,23 @@ The model is deployed as an interactive **Streamlit web application** that runs 
 
 ---
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 car_price_prediction/
 │
-├── 📓 car_price_prediction.ipynb   ← Full analysis & model training (Jupyter)
-├── 🌐 app.py                       ← Streamlit web application
-├── ⚙️  setup_model.py              ← Quick script to train & save model
-├── 📋 requirements.txt             ← Python package dependencies
-├── 📖 README.md                    ← This file
+├──  car_price_prediction.ipynb   ← Full analysis & model training (Jupyter)
+├──  app.py                       ← Streamlit web application
+├──   setup_model.py              ← Quick script to train & save model
+├──  requirements.txt             ← Python package dependencies
+├──  README.md                    ← This file
 │
-├── 📦 car_price_model.pkl          ← Saved trained model (after setup)
-├── 📦 label_encoders.pkl           ← Saved encodings (after setup)
-├── 📦 feature_columns.pkl          ← Feature names (after setup)
-├── 🗄️  car data.csv               ← Dataset (download from Kaggle)
+├──  car_price_model.pkl          ← Saved trained model (after setup)
+├──  label_encoders.pkl           ← Saved encodings (after setup)
+├──  feature_columns.pkl          ← Feature names (after setup)
+├──   car data.csv               ← Dataset (download from Kaggle)
 │
-└── 📊 plots/                       ← Saved EDA visualizations
+└──  plots/                       ← Saved EDA visualizations
     ├── 01_selling_price_distribution.png
     ├── 02_scatter_plots.png
     ├── 03_correlation_heatmap.png
@@ -52,7 +52,7 @@ car_price_prediction/
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 **Source:** [Car Dekho Dataset — Kaggle](https://www.kaggle.com/datasets/nehalbirla/vehicle-dataset-from-cardekho)
 
@@ -72,7 +72,7 @@ car_price_prediction/
 
 ---
 
-## 🛠️ Installation
+##  Installation
 
 ### Step 1 — Clone this Repository
 ```bash
@@ -99,7 +99,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 ### Option A — Quick Start (Recommended for Beginners)
 
@@ -131,14 +131,14 @@ jupyter notebook
 
 ---
 
-## 📈 Model Performance
+##  Model Performance
 
 | Model | MAE | RMSE | R² Score |
 |-------|-----|------|----------|
 | Linear Regression | ~1.8 | ~2.4 | ~72% |
 | K-Nearest Neighbors | ~1.2 | ~1.7 | ~82% |
 | Gradient Boosting | ~0.9 | ~1.3 | ~89% |
-| **Random Forest** ✅ | **~0.8** | **~1.1** | **~91%** |
+| **Random Forest**  | **~0.8** | **~1.1** | **~91%** |
 
 **Winner: Random Forest** — best balance of accuracy and generalization.
 
@@ -149,7 +149,7 @@ jupyter notebook
 
 ---
 
-## 🌐 Streamlit App Features
+## Streamlit App Features
 
 - 📅 Year / Car Age input
 - 🛣️ Kilometers Driven slider
@@ -164,7 +164,7 @@ jupyter notebook
 
 ---
 
-## 🔑 Key Insights from EDA
+##  Key Insights from EDA
 
 1. **Present_Price** is the strongest predictor of Selling_Price
 2. **Car_Age** and **Kms_Driven** negatively impact price
@@ -175,7 +175,7 @@ jupyter notebook
 
 ---
 
-## 📁 GitHub Setup Guide
+##  GitHub Setup Guide
 
 ### Create a New Repository
 ```bash
